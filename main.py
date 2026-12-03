@@ -1,7 +1,7 @@
 import os
 
 ENTRY = "I rang. You hit snooze nine times, then blamed me. I have filed for early retirement."
-MAX_CHARS = 100  # the gate accepts 1..100 characters
+MAX_CHARS = 100  # gate: entry must be 1..100 characters
 
 
 def entry_text():
